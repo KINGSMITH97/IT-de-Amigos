@@ -13,22 +13,22 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "IT de AMIGOS | Reliable IT Support in Accra",
+  title: "Amigos IT Services | Reliable IT Support in Accra",
   description:
-    "Practical IT support, networking, software, hardware, printers and digital marketing for businesses in Accra.",
+    "Responsive IT support for homes and businesses in Accra, including networking, website development, hardware, printers, CCTV and digital marketing.",
   openGraph: {
-    title: "IT de AMIGOS | Reliable IT Support in Accra",
+    title: "Amigos IT Services | Reliable IT Support in Accra",
     description:
-      "Practical IT support, networking, software, hardware, printers and digital marketing for businesses in Accra.",
-    siteName: "IT de AMIGOS",
+      "Responsive IT support for homes and businesses in Accra, including networking, website development, hardware, printers, CCTV and digital marketing.",
+    siteName: "Amigos IT Services",
     locale: "en_GH",
     type: "website",
   },
   twitter: {
     card: "summary",
-    title: "IT de AMIGOS | Reliable IT Support in Accra",
+    title: "Amigos IT Services | Reliable IT Support in Accra",
     description:
-      "Practical IT support, networking, software, hardware, printers and digital marketing for businesses in Accra.",
+      "Responsive IT support for homes and businesses in Accra, including networking, website development, hardware, printers, CCTV and digital marketing.",
   },
 };
 

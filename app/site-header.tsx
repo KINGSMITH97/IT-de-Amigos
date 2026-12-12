@@ -1,12 +1,13 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 
 const navigationItems = [
   { href: "#services", label: "Services", section: "services" },
   { href: "#approach", label: "How we help", section: "approach" },
-  { href: "#engagement", label: "Ways to work", section: "engagement" },
-  { href: "#industries", label: "Industries", section: "industries" },
+  { href: "#why-us", label: "Why choose us", section: "why-us" },
+  { href: "#about", label: "About us", section: "about" },
   { href: "#faq", label: "FAQs", section: "faq" },
   { href: "#contact", label: "Contact", section: "contact" },
 ];
@@ -41,7 +42,7 @@ export default function SiteHeader() {
 
   useEffect(() => {
     const sections = document.querySelectorAll<HTMLElement>(
-      "#services, #approach, #engagement, #industries, #faq, #contact"
+      "#services, #about, #approach, #why-us, #faq, #contact"
     );
     const observer = new IntersectionObserver(
       (entries) => {
@@ -74,14 +75,19 @@ export default function SiteHeader() {
   return (
     <header className="header">
       <div className="container header-inner">
-        <a className="brand" href="#top" aria-label="IT de AMIGOS home">
-          <span className="brand-mark" aria-hidden="true">
-            <span />
-            <span />
-            <span />
-          </span>
+        <a className="brand" href="#top" aria-label="Amigos IT Services home">
+          <Image
+            className="brand-logo"
+            src="/amigos-logo-symbol.png"
+            alt=""
+            width={237}
+            height={209}
+            loading="eager"
+            unoptimized
+          />
           <span className="brand-name">
-            IT de <strong>AMIGOS</strong>
+            <strong>AMIGOS</strong>
+            <span>IT SERVICES</span>
           </span>
         </a>
 

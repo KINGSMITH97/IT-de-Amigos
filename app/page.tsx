@@ -1,5 +1,6 @@
 import SiteHeader from "./site-header";
 import ServiceIllustration from "./service-illustration";
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -14,13 +15,14 @@ export default function Home() {
               IT support / Accra, Ghana
             </p>
             <h1>
-              Less tech friction.
+              Technology that works.
               <br />
-              <span>More room to move.</span>
+              <span>Support you can rely on.</span>
             </h1>
             <p className="hero-lead">
-              Networks, security, software and support—joined up around the way
-              your team actually works.
+              Responsive IT support for homes and businesses, from network
+              setup and CCTV to website development, digital marketing and
+              day-to-day help.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#services">
@@ -31,14 +33,14 @@ export default function Home() {
               </a>
             </div>
             <p className="hero-assurance">
-              Clear advice. Practical solutions. Follow-through you can count on.
+              We listen, respond and shape our support around what you need.
             </p>
           </div>
 
           <div
             className="hero-visual hero-enter hero-enter-delay"
             role="img"
-            aria-label="Animated illustration connecting IT de AMIGOS services: networking and CCTV, software and web, hardware, printers, IT support, and digital growth."
+            aria-label="Animated illustration connecting Amigos IT Services: networking, website development, hardware, printers, CCTV, digital marketing, and general IT support."
           >
             <div className="visual-grid" aria-hidden="true" />
             <ServiceIllustration />
@@ -49,18 +51,22 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="service-ticker" aria-label="Networking, CCTV, software, hardware, printers and IT support">
+      <div className="service-ticker" aria-label="Networking, websites, hardware, printers, CCTV, digital marketing and IT support">
         <div className="service-ticker-track" aria-hidden="true">
-          <span>NETWORKS</span><i />
-          <span>SECURITY</span><i />
-          <span>SOFTWARE</span><i />
-          <span>DEVICES</span><i />
-          <span>SUPPORT</span><i />
-          <span>NETWORKS</span><i />
-          <span>SECURITY</span><i />
-          <span>SOFTWARE</span><i />
-          <span>DEVICES</span><i />
-          <span>SUPPORT</span><i />
+          <span>NETWORKING</span><i />
+          <span>WEBSITES</span><i />
+          <span>HARDWARE</span><i />
+          <span>PRINTERS</span><i />
+          <span>CCTV</span><i />
+          <span>DIGITAL MARKETING</span><i />
+          <span>IT SUPPORT</span><i />
+          <span>NETWORKING</span><i />
+          <span>WEBSITES</span><i />
+          <span>HARDWARE</span><i />
+          <span>PRINTERS</span><i />
+          <span>CCTV</span><i />
+          <span>DIGITAL MARKETING</span><i />
+          <span>IT SUPPORT</span><i />
         </div>
       </div>
 
@@ -72,11 +78,11 @@ export default function Home() {
                 <span aria-hidden="true" />
                 What we do
               </p>
-              <h2>One team. Every part of your IT.</h2>
+              <h2>One provider for the IT help you need.</h2>
             </div>
             <p className="section-intro">
-              Networks, devices, software and support—joined up around your
-              business, not the other way around.
+              From network and CCTV setup to websites, digital marketing,
+              printers and everyday technical help, we support homes and businesses.
             </p>
           </div>
 
@@ -84,18 +90,21 @@ export default function Home() {
             <article className="service-card" data-reveal>
               <div className="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none">
-                  <rect x="3" y="4" width="18" height="12" rx="2" />
-                  <path d="M8 20h8M12 16v4M7 8h2M11 8h6" />
+                  <circle cx="5" cy="12" r="2" />
+                  <circle cx="12" cy="5" r="2" />
+                  <circle cx="19" cy="12" r="2" />
+                  <circle cx="12" cy="19" r="2" />
+                  <path d="m6.5 10.5 4-4m3 0 4 4m0 3-4 4m-3 0-4-4" />
                 </svg>
               </div>
               <div className="service-number">01</div>
-              <h3>Networking &amp; CCTV</h3>
+              <h3>Networking support</h3>
               <p>
-                Reliable wired and wireless networks, structured cabling and
-                CCTV systems planned around your premises.
+                Setup, configuration, troubleshooting and maintenance of wired
+                and wireless networks.
               </p>
               <a href="#contact">
-                Discuss your setup
+                Discuss network support
                 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M5 12h14M14 7l5 5-5 5" />
                 </svg>
@@ -110,13 +119,13 @@ export default function Home() {
                 </svg>
               </div>
               <div className="service-number">02</div>
-              <h3>Software &amp; web development</h3>
+              <h3>Website development</h3>
               <p>
-                Practical websites and software built to support your workflow,
-                customers and day-to-day operations.
+                Professional, easy-to-manage websites for businesses and
+                individuals.
               </p>
               <a href="#contact">
-                Build with us
+                Plan a website
                 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M5 12h14M14 7l5 5-5 5" />
                 </svg>
@@ -133,8 +142,8 @@ export default function Home() {
               <div className="service-number">03</div>
               <h3>Hardware services</h3>
               <p>
-                Device setup, diagnostics, repairs and upgrades for computers
-                and essential office equipment.
+                Diagnosis, repair, maintenance and upgrades for computers and
+                related equipment.
               </p>
               <a href="#contact">
                 Get hardware help
@@ -155,8 +164,7 @@ export default function Home() {
               <div className="service-number">04</div>
               <h3>Printer services</h3>
               <p>
-                Installation, maintenance and troubleshooting for business
-                printers, scanners and print networks.
+                Printer setup, troubleshooting, repair and maintenance.
               </p>
               <a href="#contact">
                 Resolve printer issues
@@ -169,18 +177,18 @@ export default function Home() {
             <article className="service-card" data-reveal>
               <div className="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M12 7v5l3 2M8 17h8" />
+                  <rect x="3" y="8" width="18" height="11" rx="2" />
+                  <path d="M7 8V5h10v3m-7 11v2h4v-2m-4-6h6" />
                 </svg>
               </div>
               <div className="service-number">05</div>
-              <h3>General IT support</h3>
+              <h3>CCTV installation</h3>
               <p>
-                Responsive help for users, systems and recurring technology
-                issues, with clear reporting and follow-through.
+                Supply, installation and configuration of CCTV systems for
+                homes and businesses.
               </p>
               <a href="#contact">
-                Plan ongoing support
+                Plan CCTV installation
                 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M5 12h14M14 7l5 5-5 5" />
                 </svg>
@@ -190,18 +198,36 @@ export default function Home() {
             <article className="service-card" data-reveal>
               <div className="service-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M4 20V10M9 20V6M14 20v-7M19 20V3" />
-                  <path d="M3 20h18" />
+                  <path d="M4 20V10M9 20V6M14 20v-7M19 20V3M3 20h18" />
                 </svg>
               </div>
               <div className="service-number">06</div>
               <h3>Digital marketing</h3>
               <p>
-                Clear website, search and campaign support that helps your
-                business reach and convert the right customers.
+                Digital marketing support to help your business reach and
+                connect with more customers.
               </p>
               <a href="#contact">
-                Grow your visibility
+                Discuss digital marketing
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M14 7l5 5-5 5" />
+                </svg>
+              </a>
+            </article>
+
+            <article className="service-card" data-reveal>
+              <div className="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 13v-2a8 8 0 0116 0v2m-16-1H3v6h4v-6H4Zm16 0h1v6h-4v-6h3Zm-3 6a5 5 0 01-5 3h-2" />
+                </svg>
+              </div>
+              <div className="service-number">07</div>
+              <h3>General IT support</h3>
+              <p>
+                Day-to-day technical help for homes and businesses.
+              </p>
+              <a href="#contact">
+                Get IT support
                 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M5 12h14M14 7l5 5-5 5" />
                 </svg>
@@ -214,11 +240,11 @@ export default function Home() {
       <section className="consultation-band" aria-label="Consultation call to action">
         <div className="container consultation-inner">
           <div data-reveal>
-            <p>Not sure where to start?</p>
-            <h2>Tell us what is slowing your team down.</h2>
+            <p>Need help with your technology?</p>
+            <h2>Call us to arrange a visit.</h2>
           </div>
           <a className="button button-primary" href="#contact">
-            Contact options
+            Call Amigos IT Services
           </a>
         </div>
       </section>
@@ -230,7 +256,7 @@ export default function Home() {
               <span aria-hidden="true" />
               How we work
             </p>
-            <h2>From first signal to fully sorted.</h2>
+            <h2>Clear steps, from first call to follow-up.</h2>
           </div>
 
           <div className="process-grid">
@@ -242,8 +268,8 @@ export default function Home() {
                   <path d="M8 9h8M8 12h5" />
                 </svg>
               </div>
-              <h3>We listen</h3>
-              <p>We learn how your team works and where technology is causing friction.</p>
+              <h3>Listen</h3>
+              <p>We learn what you need or what has gone wrong.</p>
             </article>
 
             <article className="process-step" data-reveal>
@@ -254,8 +280,8 @@ export default function Home() {
                   <path d="M16 16l4 4M8 11h6M11 8v6" />
                 </svg>
               </div>
-              <h3>We assess</h3>
-              <p>We identify the immediate issue, wider risks and practical options.</p>
+              <h3>Assess</h3>
+              <p>We check the site and equipment, then agree the work with you.</p>
             </article>
 
             <article className="process-step" data-reveal>
@@ -266,8 +292,8 @@ export default function Home() {
                   <path d="M2 20h20" />
                 </svg>
               </div>
-              <h3>We implement</h3>
-              <p>We complete the agreed work carefully and keep your priorities in view.</p>
+              <h3>Deliver</h3>
+              <p>We install, configure or repair, then test that it works.</p>
             </article>
 
             <article className="process-step" data-reveal>
@@ -278,95 +304,115 @@ export default function Home() {
                   <path d="M9 12l2 2 4-5" />
                 </svg>
               </div>
-              <h3>We follow through</h3>
-              <p>We confirm the outcome, explain next steps and remain available to help.</p>
+              <h3>Support</h3>
+              <p>We follow up and remain available for maintenance.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section className="engagement" id="engagement">
+      <section className="engagement" id="why-us">
         <div className="container">
           <div className="engagement-heading" data-reveal>
             <p className="section-kicker">
               <span aria-hidden="true" />
-              Ways to work together
+              Why choose us
             </p>
-            <h2>Start with the support your team needs right now.</h2>
+            <h2>A dependable IT partner that stays close.</h2>
             <p>
-              We can discuss a defined task, a planned improvement or ongoing
-              support. Scope and arrangements are agreed together before work begins.
+              We bring a wide range of IT services together, respond to our
+              customers and shape arrangements around what they need.
             </p>
           </div>
           <div className="engagement-grid">
             <article data-reveal>
-              <span className="engagement-index">01 / Immediate need</span>
-              <h3>One-off support</h3>
-              <p>Get help assessing a specific issue with a device, printer or network.</p>
-              <a href="#contact">Discuss a support request <span aria-hidden="true">→</span></a>
+              <span className="engagement-index">01 / One provider</span>
+              <h3>A wide range of IT services</h3>
+              <p>Networking, websites, hardware, printers, CCTV, digital marketing and general IT support under one roof.</p>
+              <a href="#services">Explore our services <span aria-hidden="true">→</span></a>
             </article>
             <article data-reveal>
-              <span className="engagement-index">02 / Planned improvement</span>
-              <h3>Project delivery</h3>
-              <p>Plan a website, CCTV installation, network setup or other defined project.</p>
-              <a href="#contact">Talk through a project <span aria-hidden="true">→</span></a>
+              <span className="engagement-index">02 / Responsive service</span>
+              <h3>Customer-focused support</h3>
+              <p>We listen, explain things clearly and respond when something stops working.</p>
+              <a href="#contact">Talk to our team <span aria-hidden="true">→</span></a>
             </article>
             <article data-reveal>
-              <span className="engagement-index">03 / Ongoing needs</span>
-              <h3>Regular IT support</h3>
-              <p>Explore a continuing support arrangement shaped around your organisation.</p>
-              <a href="#contact">Explore ongoing support <span aria-hidden="true">→</span></a>
+              <span className="engagement-index">03 / Flexible arrangements</span>
+              <h3>Support that fits your needs</h3>
+              <p>We agree arrangements with you to suit your home or business.</p>
+              <a href="#contact">Discuss what you need <span aria-hidden="true">→</span></a>
             </article>
           </div>
         </div>
       </section>
 
-      <section className="industries" id="industries">
-        <div className="container industries-grid">
-          <div className="industries-copy" data-reveal>
+      <section className="about" id="about">
+        <div className="container about-grid">
+          <div className="about-copy" data-reveal>
             <p className="section-kicker">
               <span aria-hidden="true" />
-              Who we support
+              About us
             </p>
-            <h2>Different teams. Different tech headaches.</h2>
+            <h2>Technology support for homes and businesses.</h2>
             <p>
-              We work with teams that need practical help, clear communication
-              and technology that supports the business without unnecessary complexity.
+              Amigos IT Services is a startup IT support company helping homes
+              and businesses keep their technology running reliably. From
+              network setup to website development, we bring a range of IT
+              services under one roof. As a young company, we stay close to our
+              customers: we listen, we respond, and we shape our arrangements
+              around what each client needs.
             </p>
-            <a className="button button-secondary" href="#contact">
-              Talk about your organisation
-            </a>
+            <div className="about-statements">
+              <article>
+                <h3>Our mission</h3>
+                <p>To keep homes and businesses connected and productive through dependable, responsive IT support.</p>
+              </article>
+              <article>
+                <h3>Our vision</h3>
+                <p>To be a trusted technology partner that customers and businesses turn to first.</p>
+              </article>
+            </div>
           </div>
 
-          <div className="industry-list" data-reveal aria-label="Industries we support">
-            <article>
-              <span aria-hidden="true">01</span>
-              <div>
-                <h3>SMEs &amp; offices</h3>
-                <p>Networks, devices and support that keep teams working.</p>
-              </div>
-            </article>
-            <article>
-              <span aria-hidden="true">02</span>
-              <div>
-                <h3>Schools</h3>
-                <p>Dependable systems for administration, learning and security.</p>
-              </div>
-            </article>
-            <article>
-              <span aria-hidden="true">03</span>
-              <div>
-                <h3>Clinics</h3>
-                <p>Practical, organised technology support for busy care teams.</p>
-              </div>
-            </article>
-            <article>
-              <span aria-hidden="true">04</span>
-              <div>
-                <h3>Retail &amp; hospitality</h3>
-                <p>Connected operations for customer-facing, fast-moving businesses.</p>
-              </div>
-            </article>
+          <div className="values-column">
+            <div className="values-heading" data-reveal>
+              <p className="section-kicker">
+                <span aria-hidden="true" />
+                What we value
+              </p>
+              <h3>What matters in every interaction.</h3>
+            </div>
+            <div className="values-list" data-reveal aria-label="Company values">
+              <article>
+                <span aria-hidden="true">01</span>
+                <div>
+                  <h3>Responsiveness</h3>
+                  <p>We act quickly when something stops working.</p>
+                </div>
+              </article>
+              <article>
+                <span aria-hidden="true">02</span>
+                <div>
+                  <h3>Reliability</h3>
+                  <p>We aim to do the job properly and stand behind it.</p>
+                </div>
+              </article>
+              <article>
+                <span aria-hidden="true">03</span>
+                <div>
+                  <h3>Customer focus</h3>
+                  <p>We explain things clearly and fit our service to the customer.</p>
+                </div>
+              </article>
+              <article>
+                <span aria-hidden="true">04</span>
+                <div>
+                  <h3>Flexibility</h3>
+                  <p>We agree arrangements that suit both sides.</p>
+                </div>
+              </article>
+            </div>
           </div>
         </div>
       </section>
@@ -380,36 +426,36 @@ export default function Home() {
             </p>
             <h2>The details matter.</h2>
             <p>We’ll help you understand the options and agree the next step.</p>
-            <a className="button button-secondary" href="#contact">View contact options</a>
+            <a className="button button-secondary" href="#contact">Call us to arrange a visit</a>
           </div>
           <div className="faq-list" data-reveal>
             <details>
               <summary>What kinds of IT work do you take on?<span aria-hidden="true" /></summary>
               <p>
-                Our services include networking and CCTV installation, software
-                and web development, hardware and printer services, general IT
-                support, and digital marketing.
+                We provide networking support, website development, hardware
+                services, printer services, CCTV installation, digital
+                marketing and general IT support.
               </p>
             </details>
             <details>
-              <summary>Can you help with a single issue or project?<span aria-hidden="true" /></summary>
+              <summary>Do you support homes as well as businesses?<span aria-hidden="true" /></summary>
               <p>
-                Yes. We can discuss a specific issue or a defined project, as
-                well as whether regular support makes sense for your team.
+                Yes. We help both homes and businesses with day-to-day IT needs,
+                equipment and installation projects.
               </p>
             </details>
             <details>
-              <summary>Do you provide on-site or remote assistance?<span aria-hidden="true" /></summary>
+              <summary>How do I arrange a visit?<span aria-hidden="true" /></summary>
               <p>
-                The right approach depends on the work involved. We’ll discuss
-                what can be handled remotely and when an on-site visit is needed.
+                Call us to discuss your needs and arrange a visit. We’ll check
+                the site and equipment, then agree the work with you.
               </p>
             </details>
             <details>
-              <summary>How quickly can you respond?<span aria-hidden="true" /></summary>
+              <summary>What happens after the work is done?<span aria-hidden="true" /></summary>
               <p>
-                Response arrangements depend on the scope and urgency. We’ll
-                confirm the expected timing before agreeing on the work.
+                We test the installation, configuration or repair, follow up
+                with you and remain available for maintenance.
               </p>
             </details>
           </div>
@@ -423,10 +469,11 @@ export default function Home() {
               <span aria-hidden="true" />
               Start a conversation
             </p>
-            <h2>Let&apos;s find the right IT solution for your organisation.</h2>
+            <h2>Let&apos;s keep your technology running reliably.</h2>
             <p>
-              We&apos;re preparing our contact channels so we can respond clearly
-              and reliably. Explore our services while the details are finalized.
+              We&apos;d welcome a short meeting to understand your IT needs and
+              show how we can help your home or business. Call us to arrange a
+              visit.
             </p>
 
             <div className="contact-details">
@@ -442,46 +489,21 @@ export default function Home() {
                   <strong>Accra, Ghana</strong>
                 </div>
               </div>
-              <div>
-                <span className="contact-detail-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none">
-                    <path d="M7 3H4a1 1 0 00-1 1c0 9.4 7.6 17 17 17a1 1 0 001-1v-3l-4-1-2 2c-4.2-1.7-6.3-3.8-8-8l2-2z" />
-                  </svg>
-                </span>
-                <div>
-                  <small>Phone / WhatsApp</small>
-                  <strong>+233 · full number coming soon</strong>
-                </div>
-              </div>
-              <div>
-                <span className="contact-detail-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none">
-                    <rect x="3" y="5" width="18" height="14" rx="2" />
-                    <path d="M3 7l9 6 9-6" />
-                  </svg>
-                </span>
-                <div>
-                  <small>Email</small>
-                  <strong>Address coming soon</strong>
-                </div>
-              </div>
             </div>
           </div>
 
-          <div className="consultation-form contact-pending">
+          <div className="consultation-form contact-call-card">
             <div className="form-heading">
-              <h3>Online enquiries are coming soon</h3>
+              <h3>Call to arrange a visit</h3>
             </div>
             <p className="form-connection-note">
-              We&apos;re finalizing the phone number, email address and enquiry
-              delivery. No information is collected or sent from this page yet.
+              Reach our team on any of these numbers:
             </p>
-            <a className="button button-primary form-submit" href="#services">
-              Browse services
-              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path d="M5 12h14M14 7l5 5-5 5" />
-              </svg>
-            </a>
+            <div className="contact-phone-list" aria-label="Amigos IT Services phone numbers">
+              <a href="tel:+233552609936">055 260 9936</a>
+              <a href="tel:+233531519797">053 151 9797</a>
+              <a href="tel:+233547262904">054 726 2904</a>
+            </div>
           </div>
         </div>
       </section>
@@ -490,33 +512,39 @@ export default function Home() {
         <div className="container">
           <div className="footer-main">
             <div className="footer-brand">
-              <a className="brand" href="#top" aria-label="IT de AMIGOS home">
-                <span className="brand-mark" aria-hidden="true">
-                  <span />
-                  <span />
-                  <span />
-                </span>
+              <a className="brand" href="#top" aria-label="Amigos IT Services home">
+                <Image
+                  className="brand-logo"
+                  src="/amigos-logo-symbol.png"
+                  alt=""
+                  width={237}
+                  height={209}
+                  unoptimized
+                />
                 <span className="brand-name">
-                  IT de <strong>AMIGOS</strong>
+                  <strong>AMIGOS</strong>
+                  <span>IT SERVICES</span>
                 </span>
               </a>
-              <p>Reliable IT support for growing organisations in Accra.</p>
+              <p>Responsive IT support for homes and businesses in Accra.</p>
             </div>
 
             <nav className="footer-links" aria-label="Footer navigation">
               <div>
                 <h3>Services</h3>
-                <a href="#services">Networking &amp; CCTV</a>
-                <a href="#services">Software &amp; web</a>
-                <a href="#services">Hardware &amp; printers</a>
-                <a href="#services">IT support</a>
+                <a href="#services">Networking support</a>
+                <a href="#services">Website development</a>
+                <a href="#services">Hardware services</a>
+                <a href="#services">Printer services</a>
+                <a href="#services">CCTV installation</a>
                 <a href="#services">Digital marketing</a>
+                <a href="#services">General IT support</a>
               </div>
               <div>
                 <h3>Company</h3>
-                <a href="#approach">How we work</a>
-                <a href="#engagement">Ways to work together</a>
-                <a href="#industries">Industries</a>
+                <a href="#about">About us</a>
+                <a href="#approach">How we help</a>
+                <a href="#why-us">Why choose us</a>
                 <a href="#faq">FAQs</a>
                 <a href="#contact">Contact</a>
               </div>
@@ -524,7 +552,7 @@ export default function Home() {
           </div>
 
           <div className="footer-bottom">
-            <p>&copy; {new Date().getFullYear()} IT de AMIGOS. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Amigos IT Services. All rights reserved.</p>
             <a href="#top">Back to top</a>
           </div>
         </div>
