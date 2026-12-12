@@ -1,4 +1,5 @@
 import SiteHeader from "./site-header";
+import ServiceIllustration from "./service-illustration";
 
 export default function Home() {
   return (
@@ -37,87 +38,10 @@ export default function Home() {
           <div
             className="hero-visual hero-enter hero-enter-delay"
             role="img"
-            aria-label="Illustration of connected IT services, including networks, devices and support."
+            aria-label="Animated illustration connecting IT de AMIGOS services: networking and CCTV, software and web, hardware, printers, IT support, and digital growth."
           >
             <div className="visual-grid" aria-hidden="true" />
-            <div className="console-window">
-              <div className="console-topbar">
-                <div className="console-brand">
-                  <span className="console-mark" aria-hidden="true">
-                    <i />
-                    <i />
-                  </span>
-                  <strong>AMIGOS <span>Service map</span></strong>
-                </div>
-                <div className="console-actions" aria-hidden="true">
-                  <span />
-                  <span />
-                  <span />
-                </div>
-              </div>
-
-              <div className="console-body">
-                <aside className="console-sidebar" aria-hidden="true">
-                  <span className="sidebar-active">
-                    <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /></svg>
-                  </span>
-                  <span><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" /><path d="M12 8v8M8 12h8" /></svg></span>
-                  <span><svg viewBox="0 0 24 24" fill="none"><path d="M4 17l5-5 4 3 7-8" /><path d="M15 7h5v5" /></svg></span>
-                  <span><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3" /><path d="M5 20c1-4 3-6 7-6s6 2 7 6" /></svg></span>
-                </aside>
-
-                <div className="console-content">
-                  <div className="console-heading">
-                    <div>
-                      <small>IT support / built around your team</small>
-                      <strong>Connected services</strong>
-                    </div>
-                    <span className="live-status">Illustration</span>
-                  </div>
-
-                  <div className="console-metrics">
-                    <article>
-                      <small>NETWORKS + CCTV</small>
-                      <strong>Plan. Install. Support.</strong>
-                      <div className="metric-dots"><i /><i /><i /><i /><i /></div>
-                    </article>
-                    <article>
-                      <small>SOFTWARE + DEVICES</small>
-                      <strong>Built for daily work.</strong>
-                      <div className="mini-bars" aria-hidden="true"><i /><i /><i /><i /><i /><i /></div>
-                    </article>
-                  </div>
-
-                  <div className="network-panel">
-                    <div className="network-panel-heading">
-                      <span>Support that works together</span>
-                      <small>Concept</small>
-                    </div>
-                    <div className="network-chart" aria-hidden="true">
-                      <div className="chart-grid" />
-                      <svg viewBox="0 0 300 92" fill="none" preserveAspectRatio="none">
-                        <path className="chart-area" d="M0 70C25 65 38 72 55 55C72 38 88 48 104 42C124 35 136 58 156 48C176 38 184 28 205 36C226 44 236 24 255 31C274 38 284 18 300 22V92H0Z" />
-                        <path className="chart-line" d="M0 70C25 65 38 72 55 55C72 38 88 48 104 42C124 35 136 58 156 48C176 38 184 28 205 36C226 44 236 24 255 31C274 38 284 18 300 22" />
-                        <circle cx="205" cy="36" r="4" />
-                      </svg>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="console-ticket">
-              <span className="ticket-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none">
-                  <path d="M20 11a8 8 0 11-4.9-7.4M20 4v7h-7" />
-                  <path d="M9 12l2 2 4-5" />
-                </svg>
-              </span>
-              <span>
-                <small>One accountable partner</small>
-                <strong>Setup through follow-through</strong>
-              </span>
-            </div>
+            <ServiceIllustration />
 
             <div className="console-orbit orbit-one" aria-hidden="true" />
             <div className="console-orbit orbit-two" aria-hidden="true" />

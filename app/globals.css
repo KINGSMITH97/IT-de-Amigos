@@ -411,6 +411,128 @@ h4 {
   letter-spacing: 0.18em;
 }
 
+.service-map-illustration {
+  position: absolute;
+  z-index: 4;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  height: calc(100% - 96px);
+  padding-inline: 10px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.service-map-route {
+  stroke: rgba(220, 255, 69, 0.28);
+  stroke-width: 1.5;
+}
+
+.service-map-route-flow {
+  stroke: var(--signal);
+  stroke-dasharray: 3 12;
+  stroke-linecap: round;
+  stroke-width: 1.6;
+  opacity: 0.8;
+  animation: service-map-flow 12s linear infinite;
+}
+
+.service-map-node rect {
+  fill: rgba(12, 31, 34, 0.92);
+  stroke: rgba(220, 255, 69, 0.24);
+  stroke-width: 1;
+}
+
+.service-map-node text {
+  fill: var(--white);
+  font-family: var(--font-space-grotesk), Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.055em;
+}
+
+.service-map-node .service-map-detail {
+  fill: #a9c1b8;
+  font-family: var(--font-inter), Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.service-map-icon-disc {
+  fill: rgba(220, 255, 69, 0.1);
+}
+
+.service-map-icon {
+  stroke: var(--signal);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.service-map-status {
+  fill: var(--signal);
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: service-map-status 2.4s ease-in-out infinite;
+}
+
+.service-map-hub rect {
+  stroke: rgba(220, 255, 69, 0.5);
+  stroke-width: 1.2;
+}
+
+.service-map-hub-ring {
+  fill: rgba(220, 255, 69, 0.08);
+  stroke: rgba(220, 255, 69, 0.35);
+  stroke-width: 1;
+}
+
+.service-map-hub-core,
+.service-map-hub-point {
+  fill: var(--signal);
+}
+
+.service-map-hub-links {
+  stroke: var(--signal);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+
+.service-map-brand {
+  fill: var(--white);
+  font-family: var(--font-space-grotesk), Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.service-map-caption {
+  fill: var(--signal);
+  font-family: var(--font-inter), Arial, sans-serif;
+  font-size: 6px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+}
+
+@keyframes service-map-flow {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+
+@keyframes service-map-status {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
 .console-window {
   position: absolute;
   z-index: 4;
@@ -1206,6 +1328,21 @@ h4 {
 
   .hero-visual {
     height: 400px;
+  }
+
+  .service-map-illustration {
+    top: 16px;
+    padding-inline: 3px;
+    height: calc(100% - 86px);
+  }
+
+  .service-map-node text {
+    font-size: 15px;
+  }
+
+  .service-map-node .service-map-detail,
+  .service-map-caption {
+    display: none;
   }
 
   .system-card-main {
@@ -2344,6 +2481,11 @@ h4 {
     transition: none;
   }
 
+  .hero-enter {
+    opacity: 1;
+    transform: none;
+  }
+
   .hero-enter,
   .visual-accent,
   .status i,
@@ -2354,6 +2496,8 @@ h4 {
   .chart-line,
   .console-ticket,
   .console-orbit,
+  .service-map-route-flow,
+  .service-map-status,
   .process-grid::before,
   .service-ticker-track {
     animation: none;
