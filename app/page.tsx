@@ -1,149 +1,43 @@
-"use client";
-
-import { FormEvent, useEffect, useState } from "react";
+import SiteHeader from "./site-header";
 
 export default function Home() {
-  const [activeSection, setActiveSection] = useState("");
-  const [formMessage, setFormMessage] = useState("");
-
-  useEffect(() => {
-    const items = document.querySelectorAll("[data-reveal]");
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    if (reduceMotion) {
-      items.forEach((item) => item.classList.add("is-visible"));
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.14, rootMargin: "0px 0px -40px" }
-    );
-
-    items.forEach((item) => observer.observe(item));
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    const sections = document.querySelectorAll<HTMLElement>(
-      "#services, #approach, #engagement, #industries, #faq, #contact"
-    );
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visibleSections = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visibleSections[0]) {
-          setActiveSection(visibleSections[0].target.id);
-        }
-      },
-      { rootMargin: "-20% 0px -65% 0px", threshold: [0, 0.25, 0.5, 0.75] }
-    );
-
-    sections.forEach((section) => observer.observe(section));
-    return () => observer.disconnect();
-  }, []);
-
-  function handleConsultationSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-
-    setFormMessage(
-      "Your details look complete. The request has not been sent because form delivery is not set up yet."
-    );
-  }
-
   return (
     <main className="site-shell">
-      <header className="header">
-        <div className="container header-inner">
-          <a className="brand" href="#top" aria-label="IT de AMIGOS home">
-            <span className="brand-mark" aria-hidden="true">
-              <span />
-              <span />
-              <span />
-            </span>
-            <span className="brand-name">
-              IT de <strong>AMIGOS</strong>
-            </span>
-          </a>
-
-          <nav className="desktop-nav" aria-label="Primary navigation">
-            <a href="#services" aria-current={activeSection === "services" ? "location" : undefined}>Services</a>
-            <a href="#approach" aria-current={activeSection === "approach" ? "location" : undefined}>How we help</a>
-            <a href="#engagement" aria-current={activeSection === "engagement" ? "location" : undefined}>Ways to work</a>
-            <a href="#industries" aria-current={activeSection === "industries" ? "location" : undefined}>Industries</a>
-            <a href="#faq" aria-current={activeSection === "faq" ? "location" : undefined}>FAQs</a>
-            <a href="#contact" aria-current={activeSection === "contact" ? "location" : undefined}>Contact</a>
-          </nav>
-
-          <a className="button button-primary header-cta" href="#contact">
-            Request a consultation
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M5 12h14M14 7l5 5-5 5" />
-            </svg>
-          </a>
-
-          <details className="mobile-menu">
-            <summary aria-label="Open navigation">
-              <span />
-              <span />
-            </summary>
-            <nav aria-label="Mobile navigation">
-              <a href="#services" aria-current={activeSection === "services" ? "location" : undefined}>Services</a>
-              <a href="#approach" aria-current={activeSection === "approach" ? "location" : undefined}>How we help</a>
-              <a href="#engagement" aria-current={activeSection === "engagement" ? "location" : undefined}>Ways to work</a>
-              <a href="#industries" aria-current={activeSection === "industries" ? "location" : undefined}>Industries</a>
-              <a href="#faq" aria-current={activeSection === "faq" ? "location" : undefined}>FAQs</a>
-              <a href="#contact" aria-current={activeSection === "contact" ? "location" : undefined}>Contact</a>
-              <a className="button button-primary" href="#contact">
-                Request a consultation
-              </a>
-            </nav>
-          </details>
-        </div>
-      </header>
+      <SiteHeader />
 
       <section className="hero" id="top">
         <div className="container hero-grid">
           <div className="hero-copy hero-enter">
             <p className="eyebrow">
               <span aria-hidden="true" />
-              IT support for growing organisations
+              IT support / Accra, Ghana
             </p>
-            <h1>Technology that works as hard as you do.</h1>
+            <h1>
+              Less tech friction.
+              <br />
+              <span>More room to move.</span>
+            </h1>
             <p className="hero-lead">
-              Practical, dependable IT support for SMEs, offices, schools,
-              clinics and hospitality teams in Accra.
+              Networks, security, software and support—joined up around the way
+              your team actually works.
             </p>
             <div className="hero-actions">
-              <a className="button button-primary" href="#contact">
-                Request a consultation
+              <a className="button button-primary" href="#services">
+                Explore services
               </a>
-              <a className="button button-secondary" href="#services">
-                Explore our services
+              <a className="button button-secondary" href="#contact">
+                Contact options
               </a>
             </div>
             <p className="hero-assurance">
-              Clear advice. Reliable execution. One accountable technology partner.
+              Clear advice. Practical solutions. Follow-through you can count on.
             </p>
           </div>
 
           <div
             className="hero-visual hero-enter hero-enter-delay"
             role="img"
-            aria-label="Illustrative example IT dashboard; no live client systems or monitoring data is shown."
+            aria-label="Illustration of connected IT services, including networks, devices and support."
           >
             <div className="visual-grid" aria-hidden="true" />
             <div className="console-window">
@@ -153,7 +47,7 @@ export default function Home() {
                     <i />
                     <i />
                   </span>
-                  <strong>AMIGOS <span>Console</span></strong>
+                  <strong>AMIGOS <span>Service map</span></strong>
                 </div>
                 <div className="console-actions" aria-hidden="true">
                   <span />
@@ -175,29 +69,29 @@ export default function Home() {
                 <div className="console-content">
                   <div className="console-heading">
                     <div>
-                      <small>Illustrative workspace</small>
-                      <strong>Office operations</strong>
+                      <small>IT support / built around your team</small>
+                      <strong>Connected services</strong>
                     </div>
-                    <span className="live-status">Example view</span>
+                    <span className="live-status">Illustration</span>
                   </div>
 
                   <div className="console-metrics">
                     <article>
-                      <small>Network overview</small>
-                      <strong>Coverage review</strong>
+                      <small>NETWORKS + CCTV</small>
+                      <strong>Plan. Install. Support.</strong>
                       <div className="metric-dots"><i /><i /><i /><i /><i /></div>
                     </article>
                     <article>
-                      <small>Device overview</small>
-                      <strong>Office equipment</strong>
+                      <small>SOFTWARE + DEVICES</small>
+                      <strong>Built for daily work.</strong>
                       <div className="mini-bars" aria-hidden="true"><i /><i /><i /><i /><i /><i /></div>
                     </article>
                   </div>
 
                   <div className="network-panel">
                     <div className="network-panel-heading">
-                      <span>Example activity</span>
-                      <small>Illustration</small>
+                      <span>Support that works together</span>
+                      <small>Concept</small>
                     </div>
                     <div className="network-chart" aria-hidden="true">
                       <div className="chart-grid" />
@@ -220,8 +114,8 @@ export default function Home() {
                 </svg>
               </span>
               <span>
-                <small>Example task</small>
-                <strong>Review network coverage</strong>
+                <small>One accountable partner</small>
+                <strong>Setup through follow-through</strong>
               </span>
             </div>
 
@@ -231,6 +125,21 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="service-ticker" aria-label="Networking, CCTV, software, hardware, printers and IT support">
+        <div className="service-ticker-track" aria-hidden="true">
+          <span>NETWORKS</span><i />
+          <span>SECURITY</span><i />
+          <span>SOFTWARE</span><i />
+          <span>DEVICES</span><i />
+          <span>SUPPORT</span><i />
+          <span>NETWORKS</span><i />
+          <span>SECURITY</span><i />
+          <span>SOFTWARE</span><i />
+          <span>DEVICES</span><i />
+          <span>SUPPORT</span><i />
+        </div>
+      </div>
+
       <section className="services" id="services">
         <div className="container">
           <div className="section-heading" data-reveal>
@@ -239,11 +148,11 @@ export default function Home() {
                 <span aria-hidden="true" />
                 What we do
               </p>
-              <h2>One partner for your everyday technology needs.</h2>
+              <h2>One team. Every part of your IT.</h2>
             </div>
             <p className="section-intro">
-              From initial setup to ongoing support, we help your team stay
-              connected, productive and secure.
+              Networks, devices, software and support—joined up around your
+              business, not the other way around.
             </p>
           </div>
 
@@ -385,7 +294,7 @@ export default function Home() {
             <h2>Tell us what is slowing your team down.</h2>
           </div>
           <a className="button button-primary" href="#contact">
-            Request a consultation
+            Contact options
           </a>
         </div>
       </section>
@@ -397,7 +306,7 @@ export default function Home() {
               <span aria-hidden="true" />
               How we work
             </p>
-            <h2>A clear process, from first conversation to follow-through.</h2>
+            <h2>From first signal to fully sorted.</h2>
           </div>
 
           <div className="process-grid">
@@ -495,7 +404,7 @@ export default function Home() {
               <span aria-hidden="true" />
               Who we support
             </p>
-            <h2>Technology support shaped around the way you operate.</h2>
+            <h2>Different teams. Different tech headaches.</h2>
             <p>
               We work with teams that need practical help, clear communication
               and technology that supports the business without unnecessary complexity.
@@ -545,9 +454,9 @@ export default function Home() {
               <span aria-hidden="true" />
               Good to know
             </p>
-            <h2>Questions before getting started?</h2>
+            <h2>The details matter.</h2>
             <p>We’ll help you understand the options and agree the next step.</p>
-            <a className="button button-secondary" href="#contact">Ask us directly</a>
+            <a className="button button-secondary" href="#contact">View contact options</a>
           </div>
           <div className="faq-list" data-reveal>
             <details>
@@ -592,8 +501,8 @@ export default function Home() {
             </p>
             <h2>Let&apos;s find the right IT solution for your organisation.</h2>
             <p>
-              Tell us what you need help with. We&apos;ll use the details below
-              to understand the issue and recommend a practical next step.
+              We&apos;re preparing our contact channels so we can respond clearly
+              and reliably. Explore our services while the details are finalized.
             </p>
 
             <div className="contact-details">
@@ -617,7 +526,7 @@ export default function Home() {
                 </span>
                 <div>
                   <small>Phone / WhatsApp</small>
-                  <strong>[PHONE PLACEHOLDER]</strong>
+                  <strong>+233 · full number coming soon</strong>
                 </div>
               </div>
               <div>
@@ -629,77 +538,27 @@ export default function Home() {
                 </span>
                 <div>
                   <small>Email</small>
-                  <strong>[EMAIL PLACEHOLDER]</strong>
+                  <strong>Address coming soon</strong>
                 </div>
               </div>
             </div>
           </div>
 
-          <form className="consultation-form" onSubmit={handleConsultationSubmit} data-reveal>
+          <div className="consultation-form contact-pending">
             <div className="form-heading">
-              <h3>Request a consultation</h3>
-              <p>Fields marked * are required.</p>
+              <h3>Online enquiries are coming soon</h3>
             </div>
             <p className="form-connection-note">
-              Contact details and form delivery will be connected before launch.
+              We&apos;re finalizing the phone number, email address and enquiry
+              delivery. No information is collected or sent from this page yet.
             </p>
-
-            <div className="form-row">
-              <label>
-                Full name *
-                <input type="text" name="name" placeholder="Your name" required />
-              </label>
-              <label>
-                Organisation
-                <input type="text" name="organisation" placeholder="Company or organisation" />
-              </label>
-            </div>
-
-            <div className="form-row">
-              <label>
-                Phone / WhatsApp *
-                <input type="tel" name="phone" placeholder="Your phone number" required />
-              </label>
-              <label>
-                Email
-                <input type="email" name="email" placeholder="you@company.com" />
-              </label>
-            </div>
-
-            <label>
-              Service needed *
-              <select name="service" defaultValue="" required>
-                <option value="" disabled>Select a service</option>
-                <option>Networking &amp; CCTV installation</option>
-                <option>Software &amp; web development</option>
-                <option>Hardware services</option>
-                <option>Printer services</option>
-                <option>General IT support</option>
-                <option>Digital marketing</option>
-                <option>Not sure yet</option>
-              </select>
-            </label>
-
-            <label>
-              How can we help? *
-              <textarea
-                name="message"
-                rows={5}
-                placeholder="Briefly describe the issue or project"
-                required
-              />
-            </label>
-
-            <button className="button button-primary form-submit" type="submit">
-              Check request details
+            <a className="button button-primary form-submit" href="#services">
+              Browse services
               <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M5 12h14M14 7l5 5-5 5" />
               </svg>
-            </button>
-            <p className="form-note" role="status" aria-live="polite">
-              {formMessage || "Submitting this form will not send your details yet."}
-            </p>
-          </form>
+            </a>
+          </div>
         </div>
       </section>
 
